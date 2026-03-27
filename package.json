@@ -1,0 +1,30 @@
+{
+  "name": "wiz-light-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for controlling WiZ smart lights. Turn lights on/off, set colors, activate scenes, and discover bulbs — all from Claude.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "wiz-light-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["mcp", "wiz", "smart-light", "iot", "claude", "claude-code"],
+  "author": "Serafin Sanchez",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
