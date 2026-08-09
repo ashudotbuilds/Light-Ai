@@ -1,0 +1,54 @@
+{
+  "error": [
+    {
+      "Sno": 2,
+      "consumer": "3378028580",
+      "error": "Invalid/Zero Solar Capacity: \"kWp\""
+    },
+    {
+      "Sno": 3,
+      "consumer": "3378028595",
+      "error": "Invalid/Zero Solar Capacity: \"kWp\""
+    },
+    {
+      "Sno": 4,
+      "consumer": "3378028597",
+      "error": "Invalid/Zero Solar Capacity: \"kWp\""
+    },
+    {
+      "Sno": 63,
+      "consumer": "3378028503",
+      "error": "Invalid/Zero Solar Capacity: \"kWp\""
+    },
+    {
+      "Sno": 64,
+      "consumer": "3378028507",
+      "error": "Invalid/Zero Solar Capacity: \"kWp\""
+    },
+    {
+      "Sno": 193,
+      "consumer": "3006030396",
+      "error": "Invalid/Zero Solar Capacity: \"kWp\""
+    },
+    {
+      "Sno": 249,
+      "consumer": "3006029524",
+      "error": "Invalid/Zero Solar Capacity: \"kWp\""
+    },
+    {
+      "Sno": 250,
+      "consumer": "3006029525",
+      "error": "Invalid/Zero Solar Capacity: \"kWp\""
+    },
+    {
+      "Sno": 275,
+      "consumer": "3006029863",
+      "error": "Invalid/Zero Solar Capacity: \"kWp\""
+    },
+    {
+      "Sno": 303,
+      "consumer": "3006031534",
+      "error": "Invalid/Zero Solar Capacity: \"kWp\""
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "error": [
+    {
+      "Sno": 31,
+      "consumer": "130112002594",
+      "error": "Invalid/Zero Solar Capacity: \"kWp\""
+    }
+  ]
+}

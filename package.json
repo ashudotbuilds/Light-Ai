@@ -1,0 +1,15 @@
+{
+  "name": "adv",
+  "module": "index.ts",
+  "type": "commonjs",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "cypress": "^15.19.0"
+  }
+}

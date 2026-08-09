@@ -1,0 +1,2909 @@
+[
+  {
+    "Sno": 1,
+    "consumer": "3378028561",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": 2,
+    "consumer": "3378028580",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": 3,
+    "consumer": "3378028595",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": 4,
+    "consumer": "3378028597",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": 5,
+    "consumer": "3378028598",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": 6,
+    "consumer": "3378028668",
+    "proposedSolarCapacity": "3 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 7,
+    "consumer": "3378028676",
+    "proposedSolarCapacity": "3 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 8,
+    "consumer": "3378028669",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 9,
+    "consumer": "3378028755",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 10,
+    "consumer": "3378028769",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 11,
+    "consumer": "3378028809",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 12,
+    "consumer": "3378028812",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 13,
+    "consumer": "3378028843",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 14,
+    "consumer": "3378028872",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 15,
+    "consumer": "3378028893",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 16,
+    "consumer": "3378028929",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 17,
+    "consumer": "3378029059",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 18,
+    "consumer": "3378029080",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 19,
+    "consumer": "3378029086",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 20,
+    "consumer": "3378029102",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 21,
+    "consumer": "3378029110",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 22,
+    "consumer": "3378029134",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 23,
+    "consumer": "3378029153",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 24,
+    "consumer": "3378029154",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 25,
+    "consumer": "3378029155",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 26,
+    "consumer": "3378029156",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 27,
+    "consumer": "3378029157",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 28,
+    "consumer": "3378029158",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 29,
+    "consumer": "3378029160",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "22 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 30,
+    "consumer": "3378029161",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 31,
+    "consumer": "3378029164",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 32,
+    "consumer": "3378029181",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "22 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 33,
+    "consumer": "3378029197",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 34,
+    "consumer": "3378029198",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 35,
+    "consumer": "3378029199",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 36,
+    "consumer": "3378029201",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 37,
+    "consumer": "3378029235",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 38,
+    "consumer": "3378029242",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 39,
+    "consumer": "3378029251",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 40,
+    "consumer": "3378029256",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 41,
+    "consumer": "3378029265",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 42,
+    "consumer": "3378029275",
+    "proposedSolarCapacity": "4 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 43,
+    "consumer": "3378029288",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 44,
+    "consumer": "3378029295",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 45,
+    "consumer": "3378029300",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 46,
+    "consumer": "3378029352",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 47,
+    "consumer": "3378029361",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 48,
+    "consumer": "3378029369",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 49,
+    "consumer": "3378029376",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 50,
+    "consumer": "3378029393",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 51,
+    "consumer": "3378029403",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 52,
+    "consumer": "3378029404",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 53,
+    "consumer": "3962036685",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "22 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 54,
+    "consumer": "3477035256",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 55,
+    "consumer": "3378028936",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 56,
+    "consumer": "3008022529",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 57,
+    "consumer": "3378028659",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 58,
+    "consumer": "3378029159",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 59,
+    "consumer": "3378028778",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 60,
+    "consumer": "3474023974",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 61,
+    "consumer": "3547032603",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 62,
+    "consumer": "3378028500",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 63,
+    "consumer": "3378028503",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "estimatedPaybackPeriod": "years",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": 64,
+    "consumer": "3378028507",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "estimatedPaybackPeriod": "years",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": 65,
+    "consumer": "3378028510",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 66,
+    "consumer": "3378028515",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 67,
+    "consumer": "3378028517",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 68,
+    "consumer": "3378028542",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 69,
+    "consumer": "3378028557",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 70,
+    "consumer": "3378028599",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 71,
+    "consumer": "3378028600",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 72,
+    "consumer": "3378028636",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 73,
+    "consumer": "3378028651",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 74,
+    "consumer": "3378028658",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 75,
+    "consumer": "3378028753",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 76,
+    "consumer": "3378028772",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 77,
+    "consumer": "3378028774",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 78,
+    "consumer": "3378028799",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 79,
+    "consumer": "3378028822",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 80,
+    "consumer": "3378028829",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 81,
+    "consumer": "3378028834",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 82,
+    "consumer": "3378028862",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 83,
+    "consumer": "3378028864",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 84,
+    "consumer": "3378028865",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 85,
+    "consumer": "3378028866",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 86,
+    "consumer": "3378028884",
+    "proposedSolarCapacity": "4 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 87,
+    "consumer": "3378028890",
+    "proposedSolarCapacity": "3 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 88,
+    "consumer": "3378028905",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 89,
+    "consumer": "3378028910",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 90,
+    "consumer": "3378028912",
+    "proposedSolarCapacity": "3 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 91,
+    "consumer": "3378028963",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 92,
+    "consumer": "3378028964",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 93,
+    "consumer": "3378028969",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 94,
+    "consumer": "3378028971",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 95,
+    "consumer": "3378028972",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 96,
+    "consumer": "3378028974",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 97,
+    "consumer": "3378028981",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 98,
+    "consumer": "3378029009",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 99,
+    "consumer": "3378029011",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 100,
+    "consumer": "3378029025",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 101,
+    "consumer": "3378029029",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 102,
+    "consumer": "3378029030",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 103,
+    "consumer": "3378029033",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 104,
+    "consumer": "3378029043",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 105,
+    "consumer": "3378029056",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 106,
+    "consumer": "3378029097",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 107,
+    "consumer": "3378029131",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 108,
+    "consumer": "3378029132",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 109,
+    "consumer": "3378029139",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 110,
+    "consumer": "3378029140",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 111,
+    "consumer": "3378029176",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 112,
+    "consumer": "3378029179",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 113,
+    "consumer": "3378029183",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 114,
+    "consumer": "3378029190",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 115,
+    "consumer": "3378029192",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 116,
+    "consumer": "3378029245",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 117,
+    "consumer": "3378029264",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 118,
+    "consumer": "3378029279",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "15 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": "CUF < 16%"
+  },
+  {
+    "Sno": 119,
+    "consumer": "3378029321",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 120,
+    "consumer": "3378029331",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 121,
+    "consumer": "3378029408",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 122,
+    "consumer": "3378029409",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 123,
+    "consumer": "3378029412",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 124,
+    "consumer": "3378029413",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "16 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 125,
+    "consumer": "3378029420",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 126,
+    "consumer": "3378029424",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 127,
+    "consumer": "3378029004",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 128,
+    "consumer": "3378028863",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 129,
+    "consumer": "3005029353",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 130,
+    "consumer": "3378029322",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 131,
+    "consumer": "3378028870",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 132,
+    "consumer": "3378028968",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 133,
+    "consumer": "3378029305",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 134,
+    "consumer": "3378029308",
+    "proposedSolarCapacity": "2.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 135,
+    "consumer": "3378029309",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 136,
+    "consumer": "3378029311",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 137,
+    "consumer": "3006031109",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 138,
+    "consumer": "3471038803",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 139,
+    "consumer": "3477035404",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 140,
+    "consumer": "3006029905",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "22 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 141,
+    "consumer": "3962036845",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 142,
+    "consumer": "3372043787",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 143,
+    "consumer": "3007027295",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 144,
+    "consumer": "3006029710",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 145,
+    "consumer": "3963018021",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 146,
+    "consumer": "3471038905",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 147,
+    "consumer": "3006029720",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 148,
+    "consumer": "3373031894",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 149,
+    "consumer": "3969019893",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 150,
+    "consumer": "3374033380",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 151,
+    "consumer": "3006029502",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "16 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 152,
+    "consumer": "3006031149",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 153,
+    "consumer": "3477035643",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 154,
+    "consumer": "3478042251",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 155,
+    "consumer": "3477035186",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 156,
+    "consumer": "3471038963",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 157,
+    "consumer": "3543025829",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 158,
+    "consumer": "3968041471",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 159,
+    "consumer": "3547032722",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 160,
+    "consumer": "3541043253",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 161,
+    "consumer": "3372044109",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 162,
+    "consumer": "3543025491",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 163,
+    "consumer": "3477035589",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 164,
+    "consumer": "3008021914",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "17 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 165,
+    "consumer": "3477035593",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 166,
+    "consumer": "3967026977",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 167,
+    "consumer": "3478043061",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 168,
+    "consumer": "3478042273",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 169,
+    "consumer": "3006030073",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "17 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 170,
+    "consumer": "3006030083",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 171,
+    "consumer": "3006030085",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 172,
+    "consumer": "3006030090",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 173,
+    "consumer": "3372043675",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 174,
+    "consumer": "3006030107",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 175,
+    "consumer": "3006030141",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 176,
+    "consumer": "3006030152",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 177,
+    "consumer": "3006030158",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 178,
+    "consumer": "3006030247",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 179,
+    "consumer": "3006030559",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 180,
+    "consumer": "3006030309",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 181,
+    "consumer": "3006029692",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 182,
+    "consumer": "3006030310",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 183,
+    "consumer": "3006030336",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 184,
+    "consumer": "3962037565",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "22 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 185,
+    "consumer": "3006030337",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 186,
+    "consumer": "3006030343",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 187,
+    "consumer": "3006030353",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 188,
+    "consumer": "3006030365",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 189,
+    "consumer": "3006030371",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 190,
+    "consumer": "3006030373",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 191,
+    "consumer": "3006030374",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 192,
+    "consumer": "3006030389",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 193,
+    "consumer": "3006030396",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "estimatedPaybackPeriod": "years",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": 194,
+    "consumer": "3006030415",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 195,
+    "consumer": "3006030490",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 196,
+    "consumer": "3006030502",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 197,
+    "consumer": "3006030508",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 198,
+    "consumer": "3006030527",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 199,
+    "consumer": "3006030598",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 200,
+    "consumer": "3006030602",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 201,
+    "consumer": "3006030603",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 202,
+    "consumer": "3006030607",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 203,
+    "consumer": "3006030608",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 204,
+    "consumer": "3006030617",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 205,
+    "consumer": "3006030634",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 206,
+    "consumer": "3006030651",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 207,
+    "consumer": "3006030656",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 208,
+    "consumer": "3006030693",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 209,
+    "consumer": "3006030725",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 210,
+    "consumer": "3378028729",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 211,
+    "consumer": "3006030755",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 212,
+    "consumer": "3964038661",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 213,
+    "consumer": "3006030770",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 214,
+    "consumer": "3006030777",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 215,
+    "consumer": "3006030784",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 216,
+    "consumer": "3006030785",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 217,
+    "consumer": "3006030807",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 218,
+    "consumer": "3969019885",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 219,
+    "consumer": "3006030906",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 220,
+    "consumer": "3006030938",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 221,
+    "consumer": "3006030953",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 222,
+    "consumer": "3006030974",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 223,
+    "consumer": "3006029963",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 224,
+    "consumer": "3006030999",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 225,
+    "consumer": "3006031010",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 226,
+    "consumer": "3006031057",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 227,
+    "consumer": "3477035654",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 228,
+    "consumer": "3002026825",
+    "proposedSolarCapacity": "13.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 229,
+    "consumer": "3006031098",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 230,
+    "consumer": "3006031099",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 231,
+    "consumer": "3006031146",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 232,
+    "consumer": "3006031153",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 233,
+    "consumer": "3006031173",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 234,
+    "consumer": "3374033398",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "22 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 235,
+    "consumer": "3006031194",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 236,
+    "consumer": "3006031197",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 237,
+    "consumer": "3477035182",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 238,
+    "consumer": "3006031239",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 239,
+    "consumer": "3006031241",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 240,
+    "consumer": "3006031244",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 241,
+    "consumer": "3006030866",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 242,
+    "consumer": "3006031254",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 243,
+    "consumer": "3002026804",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 244,
+    "consumer": "3006031256",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 245,
+    "consumer": "3006031257",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 246,
+    "consumer": "3969019754",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 247,
+    "consumer": "3008021948",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 248,
+    "consumer": "3006029521",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 249,
+    "consumer": "3006029524",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "estimatedPaybackPeriod": "years",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": 250,
+    "consumer": "3006029525",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "estimatedPaybackPeriod": "years",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": 251,
+    "consumer": "3374033463",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 252,
+    "consumer": "3006029526",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 253,
+    "consumer": "3006029572",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 254,
+    "consumer": "3006029584",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 256,
+    "consumer": "3006029604",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "17 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 257,
+    "consumer": "3006029612",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 258,
+    "consumer": "3006029615",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 259,
+    "consumer": "3006029616",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 260,
+    "consumer": "3006029641",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 261,
+    "consumer": "3006029668",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 262,
+    "consumer": "3006029683",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 263,
+    "consumer": "3006029715",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 264,
+    "consumer": "3006029717",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 265,
+    "consumer": "3006029727",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 266,
+    "consumer": "3006029753",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 267,
+    "consumer": "3006029779",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 268,
+    "consumer": "3006029782",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 269,
+    "consumer": "3006029813",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 270,
+    "consumer": "3478043442",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 271,
+    "consumer": "3006029840",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 272,
+    "consumer": "3006029841",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 273,
+    "consumer": "3006029843",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 274,
+    "consumer": "3006029858",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "17 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 275,
+    "consumer": "3006029863",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "estimatedPaybackPeriod": "years",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": 276,
+    "consumer": "3006029865",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 277,
+    "consumer": "3006029866",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 278,
+    "consumer": "3006029919",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 279,
+    "consumer": "3006030002",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 280,
+    "consumer": "3006030018",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 281,
+    "consumer": "3006030019",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 282,
+    "consumer": "3006030029",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 283,
+    "consumer": "3477035615",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 284,
+    "consumer": "3006030051",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 285,
+    "consumer": "3006031259",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 286,
+    "consumer": "3006031260",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 287,
+    "consumer": "3006031273",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 288,
+    "consumer": "3006031338",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 289,
+    "consumer": "3006031339",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 290,
+    "consumer": "3006031342",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 291,
+    "consumer": "3006031343",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 292,
+    "consumer": "3006031344",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 293,
+    "consumer": "3006031345",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 294,
+    "consumer": "3006029693",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 295,
+    "consumer": "3006031381",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 296,
+    "consumer": "3006031402",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 297,
+    "consumer": "3006031407",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 298,
+    "consumer": "3006031482",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 299,
+    "consumer": "3006031501",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 300,
+    "consumer": "3006031502",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 301,
+    "consumer": "3006031505",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 302,
+    "consumer": "3006031531",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 303,
+    "consumer": "3006031534",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "estimatedPaybackPeriod": "years",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": 304,
+    "consumer": "3006031578",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "17 %",
+    "estimatedPaybackPeriod": "6 years",
+    "remark": ""
+  },
+  {
+    "Sno": 305,
+    "consumer": "3006031635",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 306,
+    "consumer": "3006031651",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 307,
+    "consumer": "3964038898",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 308,
+    "consumer": "3006031673",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 309,
+    "consumer": "3006031685",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 310,
+    "consumer": "3006031698",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 311,
+    "consumer": "3963018284",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 312,
+    "consumer": "3006031702",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 313,
+    "consumer": "3006031796",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 314,
+    "consumer": "3006031814",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 315,
+    "consumer": "3006031823",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 316,
+    "consumer": "3006031831",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 317,
+    "consumer": "3006031833",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 318,
+    "consumer": "3006031874",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 319,
+    "consumer": "3006031888",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 320,
+    "consumer": "3006031895",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "16 %",
+    "estimatedPaybackPeriod": "6 years",
+    "remark": ""
+  },
+  {
+    "Sno": 321,
+    "consumer": "3006031940",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "2 years",
+    "remark": ""
+  },
+  {
+    "Sno": 322,
+    "consumer": "3006031956",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 323,
+    "consumer": "3969019714",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 324,
+    "consumer": "3006031967",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 325,
+    "consumer": "3962037475",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 326,
+    "consumer": "3006031992",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 327,
+    "consumer": "3006032003",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 328,
+    "consumer": "3006032006",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 329,
+    "consumer": "3478042692",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 330,
+    "consumer": "3376030592",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 331,
+    "consumer": "3477035307",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 332,
+    "consumer": "3006030386",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 333,
+    "consumer": "3006031190",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 334,
+    "consumer": "3006029998",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 335,
+    "consumer": "3006031196",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 336,
+    "consumer": "3962036975",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 337,
+    "consumer": "3007027587",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 338,
+    "consumer": "3006031494",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 339,
+    "consumer": "3007026854",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 340,
+    "consumer": "3007026858",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 341,
+    "consumer": "3007026892",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 342,
+    "consumer": "3007026934",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 343,
+    "consumer": "3007026944",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "17 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 344,
+    "consumer": "3007026996",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 345,
+    "consumer": "3007026999",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 346,
+    "consumer": "3007027005",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 347,
+    "consumer": "3007027053",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 348,
+    "consumer": "3007027076",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 349,
+    "consumer": "3007027093",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 350,
+    "consumer": "3007027117",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 351,
+    "consumer": "3007027119",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 352,
+    "consumer": "3007027157",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 353,
+    "consumer": "3007027177",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 354,
+    "consumer": "3007027195",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "3 years",
+    "remark": ""
+  },
+  {
+    "Sno": 355,
+    "consumer": "3007027210",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 356,
+    "consumer": "3007027222",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 357,
+    "consumer": "3007027226",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 358,
+    "consumer": "3007027240",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 359,
+    "consumer": "3007027284",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "5 years",
+    "remark": ""
+  },
+  {
+    "Sno": 360,
+    "consumer": "3007027322",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 361,
+    "consumer": "3007027345",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 362,
+    "consumer": "3007027349",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 363,
+    "consumer": "3007027365",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 364,
+    "consumer": "3007027377",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  },
+  {
+    "Sno": 365,
+    "consumer": "3007027390",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "estimatedPaybackPeriod": "4 years",
+    "remark": ""
+  }
+]

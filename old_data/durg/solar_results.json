@@ -1,0 +1,1024 @@
+[
+  {
+    "Sno": "39",
+    "consumer": "1004490333",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "40",
+    "consumer": "1004490334",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "41",
+    "consumer": "1004490335",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": "43",
+    "consumer": "1004490337",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "remark": ""
+  },
+  {
+    "Sno": "44",
+    "consumer": "1004490338",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "45",
+    "consumer": "1004490340",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "46",
+    "consumer": "1004490345",
+    "proposedSolarCapacity": "4.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "47",
+    "consumer": "1004490351",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "48",
+    "consumer": "1004490352",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "49",
+    "consumer": "1004490354",
+    "proposedSolarCapacity": "4.5 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "remark": ""
+  },
+  {
+    "Sno": "50",
+    "consumer": "1004490356",
+    "proposedSolarCapacity": "2.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "51",
+    "consumer": "1004490359",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "52",
+    "consumer": "1004490360",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "53",
+    "consumer": "1004490362",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "54",
+    "consumer": "1004490366",
+    "proposedSolarCapacity": "2.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "55",
+    "consumer": "1004490367",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "remark": ""
+  },
+  {
+    "Sno": "56",
+    "consumer": "1004490369",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "57",
+    "consumer": "1004490370",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "58",
+    "consumer": "1004490371",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "59",
+    "consumer": "1004490372",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "remark": ""
+  },
+  {
+    "Sno": "60",
+    "consumer": "1004490393",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "61",
+    "consumer": "1004490394",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "62",
+    "consumer": "1004490398",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "17 %",
+    "remark": ""
+  },
+  {
+    "Sno": "63",
+    "consumer": "1004490404",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "64",
+    "consumer": "1004490409",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "65",
+    "consumer": "1004490413",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "66",
+    "consumer": "1004490415",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "remark": ""
+  },
+  {
+    "Sno": "67",
+    "consumer": "1004490417",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "68",
+    "consumer": "1004490420",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "69",
+    "consumer": "1004490424",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "70",
+    "consumer": "1004490426",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "remark": ""
+  },
+  {
+    "Sno": "71",
+    "consumer": "1004490429",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "72",
+    "consumer": "1004490431",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": "73",
+    "consumer": "1004490434",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": "74",
+    "consumer": "1004490436",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "75",
+    "consumer": "1004491222",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "76",
+    "consumer": "1004491244",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "77",
+    "consumer": "1004491246",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "78",
+    "consumer": "1004491247",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "79",
+    "consumer": "1004491249",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "80",
+    "consumer": "1004491251",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "remark": ""
+  },
+  {
+    "Sno": "81",
+    "consumer": "1004491252",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "82",
+    "consumer": "1004491254",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "83",
+    "consumer": "1004491256",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "84",
+    "consumer": "1004491258",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "85",
+    "consumer": "1004491259",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "86",
+    "consumer": "1004491261",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "87",
+    "consumer": "1004491262",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "88",
+    "consumer": "1004491263",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "89",
+    "consumer": "1004491264",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "90",
+    "consumer": "1004491265",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "91",
+    "consumer": "1004491266",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "92",
+    "consumer": "1004491267",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "93",
+    "consumer": "1004491268",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "94",
+    "consumer": "1004491269",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "95",
+    "consumer": "1004491270",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "96",
+    "consumer": "1004491284",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "97",
+    "consumer": "1004491288",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "remark": ""
+  },
+  {
+    "Sno": "99",
+    "consumer": "1004491292",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": "100",
+    "consumer": "1004491295",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "101",
+    "consumer": "1004491297",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "102",
+    "consumer": "1004491299",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": "103",
+    "consumer": "1004491303",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "remark": ""
+  },
+  {
+    "Sno": "104",
+    "consumer": "1004491305",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": "105",
+    "consumer": "1004491307",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": "106",
+    "consumer": "1004491310",
+    "proposedSolarCapacity": "2.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "107",
+    "consumer": "1004491313",
+    "proposedSolarCapacity": "2.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "108",
+    "consumer": "1004491317",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "109",
+    "consumer": "1004491323",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "110",
+    "consumer": "1004491328",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "111",
+    "consumer": "1004491330",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "112",
+    "consumer": "1004491332",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "113",
+    "consumer": "1004491335",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": "114",
+    "consumer": "1004491339",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "115",
+    "consumer": "1004491340",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "116",
+    "consumer": "1004491351",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "117",
+    "consumer": "1004491353",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "118",
+    "consumer": "1004491355",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "119",
+    "consumer": "1004491357",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "120",
+    "consumer": "1004491359",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "121",
+    "consumer": "1004491361",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": "122",
+    "consumer": "1004491367",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "123",
+    "consumer": "1004491372",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "124",
+    "consumer": "1004491373",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "125",
+    "consumer": "1004491374",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "126",
+    "consumer": "1004491375",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "19 %",
+    "remark": ""
+  },
+  {
+    "Sno": "127",
+    "consumer": "1004491376",
+    "proposedSolarCapacity": "3.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "128",
+    "consumer": "1004491379",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "129",
+    "consumer": "1004491381",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "130",
+    "consumer": "1004491384",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "remark": ""
+  },
+  {
+    "Sno": "131",
+    "consumer": "1004491427",
+    "proposedSolarCapacity": "6 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "132",
+    "consumer": "1004491431",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "133",
+    "consumer": "1004491442",
+    "proposedSolarCapacity": "2.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "134",
+    "consumer": "1004491444",
+    "proposedSolarCapacity": "6 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "135",
+    "consumer": "1004491451",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "136",
+    "consumer": "1004491452",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": "137",
+    "consumer": "1004491453",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "138",
+    "consumer": "1004491455",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "139",
+    "consumer": "1004491457",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "140",
+    "consumer": "1004491459",
+    "proposedSolarCapacity": "2 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "remark": ""
+  },
+  {
+    "Sno": "141",
+    "consumer": "1004491460",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "142",
+    "consumer": "1004491461",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "143",
+    "consumer": "1004491462",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "144",
+    "consumer": "1004491463",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "145",
+    "consumer": "1004492525",
+    "proposedSolarCapacity": "0.00 kWp",
+    "capacityUtilizationFactor": "%",
+    "remark": "Proposed Capacity = 0kWp | CUF < 16%"
+  },
+  {
+    "Sno": "146",
+    "consumer": "1004492527",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "147",
+    "consumer": "1004492528",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "148",
+    "consumer": "1004492529",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "149",
+    "consumer": "1004492531",
+    "proposedSolarCapacity": "5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "150",
+    "consumer": "1004492533",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "151",
+    "consumer": "1004492534",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "152",
+    "consumer": "1004492536",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "153",
+    "consumer": "1004492537",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "remark": ""
+  },
+  {
+    "Sno": "154",
+    "consumer": "1004492538",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "remark": ""
+  },
+  {
+    "Sno": "155",
+    "consumer": "1004492539",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "remark": ""
+  },
+  {
+    "Sno": "156",
+    "consumer": "1004492541",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "13 %",
+    "remark": "CUF < 16%"
+  },
+  {
+    "Sno": "157",
+    "consumer": "1004492545",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "158",
+    "consumer": "1004492547",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "159",
+    "consumer": "1004492552",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "remark": ""
+  },
+  {
+    "Sno": "160",
+    "consumer": "1004492556",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "13 %",
+    "remark": "CUF < 16%"
+  },
+  {
+    "Sno": "161",
+    "consumer": "1004492559",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "162",
+    "consumer": "1004492562",
+    "proposedSolarCapacity": "1.5 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "163",
+    "consumer": "1004492565",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "164",
+    "consumer": "1004492569",
+    "proposedSolarCapacity": "4.5 kWp",
+    "capacityUtilizationFactor": "18 %",
+    "remark": ""
+  },
+  {
+    "Sno": "165",
+    "consumer": "1004492570",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "166",
+    "consumer": "1004492669",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "167",
+    "consumer": "1004492671",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "168",
+    "consumer": "1004492675",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "21 %",
+    "remark": ""
+  },
+  {
+    "Sno": "169",
+    "consumer": "1004492681",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "170",
+    "consumer": "1004492691",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "remark": ""
+  },
+  {
+    "Sno": "171",
+    "consumer": "1004492693",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "172",
+    "consumer": "1004492695",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "173",
+    "consumer": "1004492696",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "174",
+    "consumer": "1004492698",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "175",
+    "consumer": "1004492702",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "176",
+    "consumer": "1004492703",
+    "proposedSolarCapacity": "kWp",
+    "capacityUtilizationFactor": "%",
+    "remark": ""
+  },
+  {
+    "Sno": "177",
+    "consumer": "1004492708",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "178",
+    "consumer": "1004492710",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "179",
+    "consumer": "1004492711",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "180",
+    "consumer": "1004492712",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "181",
+    "consumer": "1004492714",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "182",
+    "consumer": "1004492716",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "183",
+    "consumer": "1004492718",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "184",
+    "consumer": "1004492720",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "185",
+    "consumer": "1004492722",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  },
+  {
+    "Sno": "186",
+    "consumer": "1004492724",
+    "proposedSolarCapacity": "1 kWp",
+    "capacityUtilizationFactor": "20 %",
+    "remark": ""
+  }
+]
