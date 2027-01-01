@@ -8,19 +8,30 @@
     "wiz-light-mcp": "./dist/index.js"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsc && node -e \"import('node:fs').then(fs => fs.copyFileSync('src/audio_sync.py', 'dist/audio_sync.py'))\"",
     "start": "node dist/index.js",
-    "dev": "tsc && node dist/index.js",
+    "start:http": "node dist/index.js --http",
+    "dev": "npm run build && node dist/index.js",
+    "audio-sync": "python src/audio_sync.py",
     "prepublishOnly": "npm run build"
   },
-  "keywords": ["mcp", "wiz", "smart-light", "iot", "claude", "claude-code"],
+  "keywords": [
+    "mcp",
+    "wiz",
+    "smart-light",
+    "iot",
+    "claude",
+    "claude-code"
+  ],
   "author": "Serafin Sanchez",
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.28.0",
+    "express": "^5.3.0",
     "zod": "^3.22.0"
   },
   "devDependencies": {
+    "@types/express": "^5.0.6",
     "@types/node": "^20.0.0",
     "typescript": "^5.2.0"
   },

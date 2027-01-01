@@ -1,3 +1,10 @@
 node_modules/
 dist/
 .DS_Store
+__pycache__/
+*.pyc
+
+.env
+.viasocket-flows.json
+Instagram Post + Automation/.env
+Instagram Post + Automation/.viasocket-flows.json
